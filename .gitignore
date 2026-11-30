@@ -1,0 +1,11 @@
+# Dependensi & hasil build (jangan diunggah)
+node_modules/
+dist/
+
+# Rahasia lokal
+.env
+.env.*
+
+# Lain-lain
+.DS_Store
+*.log

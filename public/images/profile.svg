@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+<rect width="480" height="480" fill="#1a2030"/>
+<circle cx="240" cy="190" r="80" fill="#2b3550"/>
+<path d="M80 480c0-92 72-150 160-150s160 58 160 150z" fill="#2b3550"/>
+<text x="240" y="440" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#98a0ba">Ganti dengan foto asli</text>
+</svg>
